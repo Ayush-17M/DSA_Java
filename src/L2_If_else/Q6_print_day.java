@@ -7,6 +7,7 @@ public class Q6_print_day {
         System.out.println("Printing the sunday monday:");
         System.out.print("Enter the number 1 to 7: ");
         int day = input.nextInt();
+        // switch case
         switch(day){
             case 1 -> System.out.println("Monday");
             case 2 -> System.out.println("Tuesday");
