@@ -6,9 +6,7 @@ public class Car {
     private int fuelLevel;
     private long costOfPurchase;
 
-    public Car(){
-
-    }
+    public Car(){}
 
     public Car(String color, String model, int fuelLevel, long costOfPurchase) {
         this.color = color;
